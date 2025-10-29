@@ -1,5 +1,6 @@
 * {
     border: thin solid black;
+    box-sizing: border-box;
 }
 
 body {
@@ -10,10 +11,22 @@ body {
     margin: 0;
 
     height: 100vh;
+
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
 }
 
 #sidebar {
     grid-row: span 2;
+    background-color: rgb(47, 122, 235);
+    color: white;
+
+    font-size: larger;
+}
+
+#sidebar button {
+    background: none;
+    color: inherit;
+    font-size: inherit;
 }
 
 #header {
